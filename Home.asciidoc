@@ -1,4 +1,0 @@
-Welcome to the kondo_driver wiki!  
-
-## ftdi_sioの自動読み込み  
-/etc/modules-load.d/modules.conf に  ftdi_sio と記入する
