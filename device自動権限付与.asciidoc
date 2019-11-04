@@ -1,0 +1,1 @@
+etc/udev/rules.d/に kondo_driver/etc内の 80-kondo-ics.rulesをコピー
