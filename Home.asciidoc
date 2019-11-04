@@ -1,5 +1,5 @@
 Welcome to the kondo_driver wiki!  
 
 ## ftdi_sioの自動読み込み  
-/etc/modules-load.d/modules.conf 内で以下を追加    
+/etc/modules-load.d/modules.conf 内で以下を追加<br>   
 ftdi_sio  
